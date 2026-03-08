@@ -1,0 +1,14 @@
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.GeneratedMSBuildEditorConfig.editorconfig
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.AssemblyInfoInputs.cache
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.AssemblyInfo.cs
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.csproj.CoreCompileInputs.cache
+D:\TareaMatriz\TareaMatriz\bin\Debug\net8.0\TareaMatriz.exe
+D:\TareaMatriz\TareaMatriz\bin\Debug\net8.0\TareaMatriz.deps.json
+D:\TareaMatriz\TareaMatriz\bin\Debug\net8.0\TareaMatriz.runtimeconfig.json
+D:\TareaMatriz\TareaMatriz\bin\Debug\net8.0\TareaMatriz.dll
+D:\TareaMatriz\TareaMatriz\bin\Debug\net8.0\TareaMatriz.pdb
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.dll
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\refint\TareaMatriz.dll
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.pdb
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\TareaMatriz.genruntimeconfig.cache
+D:\TareaMatriz\TareaMatriz\obj\Debug\net8.0\ref\TareaMatriz.dll
